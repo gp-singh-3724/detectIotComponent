@@ -1,0 +1,22 @@
+train: ../dataset/train/images
+val: ../dataset/valid/images
+test: ../dataset/test/images
+
+nc: 4
+names: ['SIM_EMPTY', 'SIM_INSERTED', 'USB_CONNECTED', 'USB_NOT_CONNECTED']
+
+roboflow:
+  workspace: gurpreet-singh-lna07
+  project: e2etester
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/gurpreet-singh-lna07/e2etester/dataset/1
+
+# nc: 19
+# names: ['B1_LED_GREEN', 'B1_LED_OFF', 'B2_LED_GREEN', 'B2_LED_OFF', 'B3_LED_GREEN', 'B3_LED_OFF', 'Function_Button', 'IOT_Device', 'NLED_GREEN', 'N_LED_GREEN', 'N_LED_OFF', 'N_LED_RED', 'Power_Button', 'Sim_Slot', 'Speaker', 'USB_Connected', 'USB_Slot', 'Volume_Down_Button', 'Volume_Up_Button']
+# roboflow:
+#   workspace: gurpreet-singh-lna07
+#   project: gurpreet-singh-lna07
+#   version: dataset
+#   license: Private
+#   url: https://app.roboflow.com/gurpreet-singh-lna07/gurpreet-singh-lna07/dataset

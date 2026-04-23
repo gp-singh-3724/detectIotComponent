@@ -1,0 +1,15 @@
+# Labels of dataset
+.txt
+
+# Images of dataset
+.jpg
+.png
+.jpeg
+
+# Folders to exclude
+oldRuns
+oldDataSet
+dataset
+
+.cache
+.csv
