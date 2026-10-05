@@ -25,3 +25,4 @@ __pycache__/
 .svelte-kit/
 .wrangler/
 .turbo/
+.DS_Store
